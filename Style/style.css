@@ -54,6 +54,7 @@ body {
 @media screen and (max-width: 830px) {
     #relogio {
         width: 90%;
+        height: 80%;
     }
 }
 
